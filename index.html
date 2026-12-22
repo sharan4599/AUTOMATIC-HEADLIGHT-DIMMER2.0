@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Automatic Headlight Dimmer mini project report, prototype photos and demonstration video."><title>Automatic Headlight Dimmer | Team Spark-X</title><style>
+:root{--green:#14532d;--green2:#166534;--mint:#dcfce7;--ink:#173326;--paper:#f5fbf6;--line:#d5e8da}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.65}.hero{padding:64px 22px 54px;background:radial-gradient(circle at 85% 15%,#4ade8055,transparent 28%),linear-gradient(135deg,#052e16,#166534 62%,#15803d);color:white}.wrap{max-width:1040px;margin:auto}.tag{display:inline-block;border:1px solid #bbf7d0aa;border-radius:99px;padding:5px 12px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#dcfce7}h1{font-size:clamp(2.2rem,6vw,4.4rem);line-height:1.06;margin:18px 0}.hero p{max-width:700px;color:#e4f5e8;font-size:1.08rem}.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.meta span{background:#ffffff18;border:1px solid #ffffff35;border-radius:12px;padding:9px 13px;font-size:.9rem}.layout{max-width:1120px;margin:26px auto;padding:0 18px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:22px}aside{position:sticky;top:14px;align-self:start;background:white;border:1px solid var(--line);border-radius:16px;padding:16px;max-height:calc(100vh - 28px);overflow:auto}aside h3{margin:0 0 10px;color:var(--green)}aside a{display:block;color:#286341;text-decoration:none;font-size:.85rem;padding:4px 0}aside a:hover{text-decoration:underline}main{min-width:0}.report-page,.media-section{background:white;border:1px solid var(--line);border-radius:18px;padding:clamp(18px,4vw,34px);margin-bottom:20px;box-shadow:0 8px 28px #14532d0a}.page-label,.eyebrow{font-size:.72rem;letter-spacing:.14em;font-weight:800;color:#15803d;text-transform:uppercase}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:.94rem;line-height:1.65;margin:14px 0 0;color:#203b2b}.report-heading{color:#14532d;font-size:1.04rem}.media-section h2{margin:5px 0 8px;color:#14532d}.muted{color:#607968;margin-top:0}.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}figure{margin:0;background:#f3faf4;border:1px solid var(--line);border-radius:14px;overflow:hidden}figure img{display:block;width:100%;height:auto;max-height:480px;object-fit:contain;background:#e8f5eb}figcaption{padding:10px 12px;font-size:.85rem;color:#42634d}.video-card{border-top:1px solid var(--line);padding-top:22px}video{width:100%;max-height:520px;border-radius:14px;background:#07150c;margin-top:10px}.download{display:inline-block;margin-top:14px;padding:10px 15px;border-radius:10px;background:#166534;color:white;text-decoration:none;font-weight:700}footer{text-align:center;padding:28px;color:#587360;font-size:.85rem}@media(max-width:800px){.layout{grid-template-columns:1fr}aside{position:static;max-height:none}.gallery{grid-template-columns:1fr}}@media print{aside{display:none}.layout{display:block}.report-page,.media-section{break-inside:avoid;box-shadow:none}}
+</style></head><body>
+<header class="hero"><div class="wrap"><span class="tag">Team Spark-X · Smart Mobility &amp; Transportation</span><h1>Automatic<br>Headlight Dimmer</h1><p>A mini project report with the complete report text, prototype photographs and the submitted demonstration video in one scrollable website.</p><div class="meta"><span>ESP32-CAM</span><span>5 V Relay</span><span>Two 1 W LEDs</span><span>November 2026</span></div></div></header>
+<div class="layout"><aside><h3>On this page</h3><a href="#top">Back to top</a><a href="#page-1">Page 1</a><a href="#page-2">Page 2</a><a href="#page-3">Page 3</a><a href="#page-4">Page 4</a><a href="#page-5">Page 5</a><a href="#page-6">Page 6</a><a href="#page-7">Page 7</a><a href="#page-8">Page 8</a><a href="#page-9">Page 9</a><a href="#page-10">Page 10</a><a href="#page-11">Page 11</a><a href="#page-12">Page 12</a><a href="#page-13">Page 13</a><a href="#page-14">Page 14</a><a href="#page-15">Page 15</a><a href="#page-16">Page 16</a><a href="#page-17">Page 17</a><a href="#page-18">Page 18</a><a href="#page-19">Page 19</a><a href="#page-20">Page 20</a><a href="#page-21">Page 21</a><a href="#prototype-gallery">Photos &amp; Video</a><a href="assets/original-report.pdf" target="_blank" rel="noopener">Original PDF file</a></aside><main id="top"><section class="report-page" id="page-1"><div class="page-label">REPORT PAGE 1</div><pre>AUTOMATIC HEADLIGHT DIMMER
+
+           A MINI PROJECT REPORT
+
+           SHARAN C R (26ME050)
+            SUPASH R (26EC335)
+            VARUN M (26AD179)
+       MUKUNTH KIRUTHIK R S (26AD099)
+            SARAN Y D (26EC275)
+
+
+        BACHELOR OF ENGINEERING
+                   in
+        MECHANICAL ENGINEERING,
+ELECTRONIC AND COMMUNICATION ENGINEERING
+
+        BACHELOR OF TECHNOLOGY
+                      in
+  ARTIFICIAL INTELLIGENCE AND DATA SCIENCE
+
+
+KPR INSTITUTE OF ENGINEERING AND TECHNOLOGY
+                (AUTONOMOUS)
+          ARASUR, COIMBATORE 641 407
+       ANNA UNIVERSITY :: CHENNAI 600 025
+                NOVEMBER 2026</pre></section><section class="report-page" id="page-2"><div class="page-label">REPORT PAGE 2</div><pre><strong class="report-heading">ACKNOWLEDGMENT</strong>
+
+We express our sincere thanks and profound gratitude to Dr. K. P. Ramasamy, Chairman, and
+Ms. Gayathri Anandakrishnan, Secretary, KPR Group of Institutions, for providing an
+excellent academic environment and for their visionary leadership and unwavering support for
+research and innovation.
+
+We are deeply grateful to Dr. M. Akila, Principal, KPR Institute of Engineering and
+Technology, for her esteemed guidance and for fostering a culture of academic excellence.
+
+We also wish to extend our thanks to Dr. K. Ravikumar, Professor and Head, Department of
+First Year Engineering, for his support and motivation. We are especially thankful to Dr.
+Ranjith Kumar E, Head of the Department, Department of Engineering Physics, for his
+guidance and support.
+
+We owe our deepest gratitude to our project supervisor, Dr. Daniel Susai J A, Assistant
+Professor I, Department of Mechanical Engineering, whose expert guidance, immense patience
+and constant encouragement have been the cornerstones of this endeavour. We also thank our
+faculty mentor, Dr. Kavitha Selvarajan, for her guidance during the hackathon.
+
+We also extend our heartfelt thanks to our beloved family, faculty members, supporting staff
+and friends for their unwavering support and motivation.
+
+
+                                                   SHARAN C R (26ME050)
+                                                   SUPASH R (26EC335)
+                                                   VARUN M (26AD179)
+                                                   MUKUNTH KIRUTHIK R S (26AD099)
+                                                   SARAN Y D (26EC275)
+
+
+
+
+                                             iii</pre></section><section class="report-page" id="page-3"><div class="page-label">REPORT PAGE 3</div><pre><strong class="report-heading">ABSTRACT</strong>
+
+High beams are useful on dark roads, but they blind the drivers of oncoming vehicles. The
+oncoming driver’s eyes need a few seconds to recover, and during that time a pedestrian, a
+pothole or a sharp curve may go unseen. Drivers are expected to dip their lights manually, but
+they may forget, especially when tired, or react too late.
+
+The Automatic Headlight Dimmer is a low-cost prototype that dips the high beam
+automatically. It is built around an ESP32-CAM module, one 5 V relay and two 1 W LEDs that
+stand in for the high beam and the low beam. The system follows a See, Decide, Act loop. The
+camera captures a low-resolution grayscale frame (QQVGA, 160 × 120). The ESP32 looks for
+a bright cluster of pixels in the road region of the frame and compares it with a threshold of
+about 220 out of 255. When an oncoming light is found, GPIO 13 releases the relay and the
+high-beam LED turns off, while the low-beam LED, which is wired directly to the supply, stays
+on. The high beam is restored only after the road has stayed clear for about 1.5 to 2 seconds,
+which prevents flicker.
+
+The prototype was tested with a toy car placed in front of the camera, since real headlights are
+not used on the bench. The threshold and the hold time are starting values that are tuned during
+testing, and the current and heat figures are design estimates that must be measured on the built
+prototype. Normally-open relay wiring means that a power failure leaves the high beam off,
+which is the safe state. Future work includes AI-based vehicle detection, MOSFET-based
+PWM dimming, adaptive matrix beams and vehicle-to-vehicle communication.
+
+
+
+
+                                               iv</pre></section><section class="report-page" id="page-4"><div class="page-label">REPORT PAGE 4</div><pre><strong class="report-heading">TABLE OF CONTENTS</strong>
+
+<strong class="report-heading">ACKNOWLEDGMENT.............................................................................................................. iii</strong>
+<strong class="report-heading">ABSTRACT.................................................................................................................................. iv</strong>
+<strong class="report-heading">LIST OF FIGURES...................................................................................................................... vi</strong>
+<strong class="report-heading">LIST OF TABLES.......................................................................................................................vii</strong>
+<strong class="report-heading">LIST OF ABBREVIATIONS....................................................................................................viii</strong>
+1. INTRODUCTION.................................................................................................................... 1
+<strong class="report-heading">    1.1 Objectives and Scope..........................................................................................................1</strong>
+<strong class="report-heading">    1.2 Overview of the Proposed System...................................................................................... 1</strong>
+<strong class="report-heading">    1.3 Direct Benefits.................................................................................................................... 2</strong>
+<strong class="report-heading">    1.4 Indirect Benefits................................................................................................................. 2</strong>
+<strong class="report-heading">    1.5 Organization of the Report.................................................................................................2</strong>
+2. REVIEW OF LITERATURE.................................................................................................. 3
+<strong class="report-heading">   2.1 Related Technical Concepts................................................................................................ 3</strong>
+<strong class="report-heading">   2.2 Existing System and Proposed System...............................................................................3</strong>
+3. SYSTEM IMPLEMENTATION.............................................................................................5
+<strong class="report-heading">    3.1 Hardware Requirements..................................................................................................... 5</strong>
+<strong class="report-heading">    3.2 ESP32-CAM Pin and Interface Details............................................................................... 5</strong>
+<strong class="report-heading">    3.3 Software Requirements.......................................................................................................6</strong>
+<strong class="report-heading">    3.4 Embedded Program Workflow...........................................................................................6</strong>
+<strong class="report-heading">    3.5 Circuit Implementation....................................................................................................... 7</strong>
+<strong class="report-heading">    3.6 Power and Safety Design.................................................................................................... 8</strong>
+4. RESULTS AND DISCUSSION............................................................................................... 9
+<strong class="report-heading">   4.1 Testing Methodology..........................................................................................................9</strong>
+<strong class="report-heading">   4.2 Prototype Images................................................................................................................9</strong>
+<strong class="report-heading">   4.3 Observed Output and Interpretation.................................................................................. 10</strong>
+<strong class="report-heading">   4.4 Results and Applications.................................................................................................. 10</strong>
+<strong class="report-heading">   4.5 Limitations and Risk Control............................................................................................10</strong>
+5. CONCLUSION AND FUTURE ENHANCEMENTS..........................................................12
+<strong class="report-heading">   5.1 Future Enhancements........................................................................................................ 12</strong>
+<strong class="report-heading">APPENDIX I – OPERATING PROCEDURE AND PRECAUTIONS...................................13</strong>
+<strong class="report-heading">REFERENCES............................................................................................................................. 14</strong>
+
+
+
+
+                                                                     v</pre></section><section class="report-page" id="page-5"><div class="page-label">REPORT PAGE 5</div><pre><strong class="report-heading">LIST OF FIGURES</strong>
+
+FIGURE NO.   FIGURE NAME.......................................................................... PAGE NO.
+
+<strong class="report-heading">3.1      Working flow of the system.................................................................................7</strong>
+<strong class="report-heading">3.2      Circuit diagram of the Automatic Headlight Dimmer..........................................7</strong>
+<strong class="report-heading">4.1      Prototype under test with both LEDs lit (ESP32-CAM and relay)......................9</strong>
+<strong class="report-heading">4.2      Wiring layout of the prototype (ESP32-CAM, relay, 1 W LEDs).......................9</strong>
+
+
+
+
+                                                    vi</pre></section><section class="report-page" id="page-6"><div class="page-label">REPORT PAGE 6</div><pre><strong class="report-heading">LIST OF TABLES</strong>
+
+TABLE NO.      TABLE NAME..............................................................................PAGE NO.
+
+<strong class="report-heading">2.1         Manual dipping compared with the proposed prototype......................................4</strong>
+<strong class="report-heading">3.1         Hardware components..........................................................................................5</strong>
+<strong class="report-heading">3.2         Connection table................................................................................................... 5</strong>
+<strong class="report-heading">3.3         Power and safety design estimates.......................................................................8</strong>
+<strong class="report-heading">4.1         Test cases and observed behaviour.....................................................................10</strong>
+
+
+
+
+                                                          vii</pre></section><section class="report-page" id="page-7"><div class="page-label">REPORT PAGE 7</div><pre><strong class="report-heading">LIST OF ABBREVIATIONS</strong>
+
+ADC      Analog-to-Digital Converter
+AI       Artificial Intelligence
+CAM      Camera
+DC       Direct Current
+GND      Ground
+GPIO     General Purpose Input/Output
+IDE      Integrated Development Environment
+LED      Light Emitting Diode
+MCPCB    Metal Core Printed Circuit Board
+MOSFET   Metal Oxide Semiconductor Field Effect Transistor
+NC       Normally Closed
+NO       Normally Open
+PWM      Pulse Width Modulation
+QQVGA    Quarter Quarter Video Graphics Array (160 × 120)
+ROI      Region Of Interest
+SD       Secure Digital
+V2V      Vehicle-to-Vehicle
+
+
+
+
+                                   viii</pre></section><section class="report-page" id="page-8"><div class="page-label">REPORT PAGE 8</div><pre><strong class="report-heading">CHAPTER 1 – INTRODUCTION</strong>
+
+Night-time driving depends on good visibility. A high beam lights up the road far ahead, but
+when a vehicle with its high beam on approaches on a dark road, the light grows so intense that
+looking ahead becomes uncomfortable for the oncoming driver. For a few seconds that driver,
+whose eyes need time to recover, can barely see the road. If a pedestrian, a pothole or a sharp
+curve lies ahead at that moment, there is very little time to react.
+
+Drivers are expected to dip their lights manually, but they may forget, especially when tired, or
+react too late. Reduced visibility therefore raises the chance of night-time accidents. A system
+that dips the high beam automatically, without the driver touching a switch, is needed.
+
+The Automatic Headlight Dimmer is a vision-based prototype that addresses this problem. It
+uses an ESP32-CAM module to watch the road ahead, one relay to switch the high beam and
+two 1 W LEDs that represent the high beam and the low beam. The project was developed by
+Team Spark-X under the hackathon theme Smart Mobility and Transportation.
+
+<strong class="report-heading">1.1 OBJECTIVES AND SCOPE</strong>
+The main objective is to build a simple, low-cost prototype that dips the high beam
+automatically when an oncoming light is seen and restores it when the road is clear. The
+specific objectives are:
+
+   •   To detect the bright headlights of an oncoming vehicle using a camera, without any
+       manual input from the driver.
+   •   To switch the high beam off automatically when an oncoming light is seen, while the
+       low beam stays on so the road is always lit.
+   •   To restore the high beam automatically once the road is clear, using a short hold delay to
+       avoid flicker.
+   •   To build the system as a simple, low-cost prototype using an ESP32-CAM, one relay
+       and 1 W LEDs.
+   •   To contribute to safer night-time travel under the theme of Smart Mobility and
+       Transportation.
+
+The scope covers a bench prototype. It was tested with a toy car placed in front of the camera,
+because real headlights are not used on the bench. It does not include installation on a real
+vehicle, testing on a public road or compliance testing against vehicle lighting regulations. The
+brightness threshold and the hold delay are starting values that are tuned during testing.
+
+<strong class="report-heading">1.2 OVERVIEW OF THE PROPOSED SYSTEM</strong>
+The proposed system follows a simple See, Decide, Act loop. In the See step, a camera watches
+the road ahead for bright headlights. In the Decide step, the ESP32 processes every frame on
+
+
+                                               1</pre></section><section class="report-page" id="page-9"><div class="page-label">REPORT PAGE 9</div><pre>board: it looks for a bright area in the road region of a low-resolution grayscale image and
+compares it with a set threshold. In the Act step, a relay cuts the high-beam LED when an
+oncoming light is found. The low-beam LED is wired directly to the supply, so it is always on.
+
+Because the camera and the controller are on one small board, the design needs only one control
+signal (GPIO 13) and one relay. With normally-open (NO) wiring, an unpowered relay keeps
+the high beam off, which is the safe default state.
+
+   •   Camera frame → ESP32-CAM brightness check → GPIO 13 → relay → high-beam
+       LED.
+   •   Low-beam LED connected directly to the 5 V supply through its own resistor, so it stays
+       on in every state.
+
+<strong class="report-heading">1.3 DIRECT BENEFITS</strong>
+The direct benefits are those that the prototype itself demonstrates:
+
+   •   The high beam is dipped automatically, with no switch operated by the driver.
+   •   The low beam remains on in every state, so the road is never left dark.
+   •   A hold timer prevents rapid on-off flicker of the high beam.
+   •   The design is simple and low-cost, using one camera module, one relay and two LEDs.
+   •   The normally-open relay wiring gives a safe default state if power fails.
+
+<strong class="report-heading">1.4 INDIRECT BENEFITS</strong>
+Indirect benefits may include less glare for oncoming drivers, better awareness of night-time
+driving risks and a starting point for more advanced driver-assistance features. These benefits
+are potential outcomes of the concept. They have not been measured on real roads.
+
+<strong class="report-heading">1.5 ORGANIZATION OF THE REPORT</strong>
+<strong class="report-heading">Chapter 1 introduces the problem, the objectives and the proposed system. Chapter 2 discusses</strong>
+the technical background and compares manual dipping with the proposed prototype. Chapter 3
+explains the hardware, the software, the circuit and the power and safety design. Chapter 4
+presents the prototype images, the testing carried out, the results, the applications and the
+limitations. Chapter 5 gives the conclusion and the future enhancements. The appendix gives
+the operating procedure and precautions, followed by the references.
+
+
+
+
+                                                2</pre></section><section class="report-page" id="page-10"><div class="page-label">REPORT PAGE 10</div><pre><strong class="report-heading">CHAPTER 2 – REVIEW OF LITERATURE</strong>
+
+Glare from oncoming headlights is a well-known night-driving problem. Vehicles carry a low
+beam for meeting traffic and a high beam for an empty road, and the driver is expected to switch
+between them. This depends on the driver noticing the oncoming vehicle in time and
+remembering to act, which becomes harder when the driver is tired. Automatic switching
+between the two beams is therefore a natural application of sensing and control.
+
+Such a system needs three parts: a sensor that detects the oncoming light, a controller that
+decides whether the beam should be dipped and a switching element that changes the beam.
+Camera-based sensing is attractive because one camera can look at the whole road scene and a
+small processor can examine each frame. The present project builds this idea in a low-cost form
+on an ESP32-CAM board.
+
+<strong class="report-heading">2.1 RELATED TECHNICAL CONCEPTS</strong>
+ESP32-CAM. The ESP32-CAM is a small board that combines an ESP32 microcontroller with
+a camera connector. The Ai-Thinker module used in this project carries an OV2640 camera.
+Because the camera and the controller are on one board, the prototype needs no separate camera
+interface.
+
+Low-resolution grayscale capture. The camera driver can return small grayscale frames. This
+project uses QQVGA frames of 160 × 120 pixels. A small frame is quick to process on the
+board, and a headlight is a bright area that remains easy to see even at this size.
+
+Region of interest and thresholding. Only the road region of the frame is examined, so that
+the sky area is ignored. Each pixel has a brightness value from 0 to 255. A pixel is treated as
+bright when its value is above a threshold of about 220. The code also checks that the bright
+pixels form a cluster, so that a single stray pixel is not mistaken for a headlight.
+
+Hysteresis and the hold timer. If the beam changed on every frame, it could flicker. A hold
+timer restores the high beam only after the road has stayed clear for about 1.5 to 2 seconds.
+
+Relay switching and normally-open wiring. A relay is an electrically controlled switch. In
+normally-open (NO) wiring, the contact is open when the relay coil is not powered, so the high-
+beam LED is off. The relay must be energised for the high beam to light, which makes a power
+failure leave the high beam off.
+
+LED current limiting. A 1 W white LED must not be connected directly to a 5 V supply. A
+series resistor limits the current, and the LED is mounted on a heatsink to carry heat away.
+
+<strong class="report-heading">2.2 EXISTING SYSTEM AND PROPOSED SYSTEM</strong>
+In the existing manual method, the driver sees the oncoming vehicle, decides to dip the lights
+and operates the switch. The proposed prototype performs the same three steps automatically. It
+
+
+                                               3</pre></section><section class="report-page" id="page-11"><div class="page-label">REPORT PAGE 11</div><pre>does not remove the driver’s responsibility. It is intended as a low-cost add-on that supports the
+driver.
+                   Table 2.1: Manual dipping compared with the proposed prototype
+ Aspect                  Manual dipping                      Proposed prototype
+ Detection               Driver notices the oncoming light   Camera and brightness threshold
+ Action                  Driver operates the switch          Relay switches the high-beam LED
+ Consistency             Depends on alertness and            Same rule applied to every frame
+                         memory
+ Low beam                Remains on                          Always on, wired directly to the supply
+ Flicker control         Not applicable                      Hold timer of about 1.5 to 2 seconds
+ Failure state           Depends on the driver               High beam off if power fails (NO
+                                                             wiring)
+
+
+
+
+                                                      4</pre></section><section class="report-page" id="page-12"><div class="page-label">REPORT PAGE 12</div><pre><strong class="report-heading">CHAPTER 3 – SYSTEM IMPLEMENTATION</strong>
+
+The implementation is divided into hardware setup, embedded programming and circuit wiring.
+The ESP32-CAM is programmed through the Arduino IDE with the ESP32 board package. The
+camera, relay and LEDs are wired as described in this chapter, and the firmware repeats the
+same four steps for every frame.
+
+<strong class="report-heading">3.1 HARDWARE REQUIREMENTS</strong>
+The principal controller is the Ai-Thinker ESP32-CAM module with an OV2640 camera. It
+examines each frame and drives the relay through GPIO 13. A 5 V relay module switches the
+high-beam LED, and a 5 V DC supply of at least 2 A powers the whole prototype.
+                               Table 3.1: Hardware components
+ Component            Specification                     Function
+ ESP32-CAM            Ai-Thinker module with            Microcontroller with camera; the eyes and
+                      OV2640 camera                     brain of the system
+ Relay module         1-channel, 5 V                    Electrically controlled switch for the high-
+                                                        beam LED
+ Power supply         5 V DC, 2 A minimum               Powers the controller, relay and both LEDs
+ High-beam LED        1 W star LED                      Switched by the relay; off when an
+                                                        oncoming light is seen
+ Low-beam LED         1 W star LED                      Wired directly to power, so it is always on
+ Resistors            2 × 5.6 Ω, 2 W                    One in series with each LED to limit its
+                                                        current
+ Heatsink             Aluminium MCPCB / heatsink        Carries heat away from each 1 W LED
+
+<strong class="report-heading">3.2 ESP32-CAM PIN AND INTERFACE DETAILS</strong>
+The ESP32-CAM is powered through its 5V pin. Power must never be given to the 3V3 pin.
+GPIO 13 is the only control signal. It drives the IN pin of the relay module. GPIO 13 is shared
+with the SD-card slot, so the SD card is left unused. The relay module should be checked to
+confirm that it triggers reliably from a 3.3 V signal and whether it is active-high or active-low.
+                                     Table 3.2: Connection table
+ From                     To                                    Purpose
+ Supply +5 V              ESP32-CAM 5V pin                      Powers the controller and camera
+ Supply +5 V              Relay VCC                             Powers the relay module
+ Supply +5 V              Relay COM                             Feeds the switch contact
+ ESP32 GPIO 13            Relay IN                              Control signal: high beam on or off
+ Relay NO                 5.6 Ω resistor → high-beam LED        LED lights only when the relay is
+                          (+)                                   energised
+
+
+
+
+                                                 5</pre></section><section class="report-page" id="page-13"><div class="page-label">REPORT PAGE 13</div><pre>From                     To                                   Purpose
+ Supply +5 V              5.6 Ω resistor → low-beam LED        Low beam stays on permanently
+                          (+)
+ All GND pins and LED Supply GND                               Common reference for power and
+ (−)                                                           signal
+
+<strong class="report-heading">3.3 SOFTWARE REQUIREMENTS</strong>
+   •    Arduino IDE with the ESP32 board package (C/C++ firmware).
+   •    ESP32 camera driver for grabbing low-resolution grayscale frames (QQVGA, 160 ×
+        120).
+   •    Region-of-interest brightness thresholding with a bright-pixel cluster check.
+   •    A hold timer (hysteresis) for anti-flicker.
+
+<strong class="report-heading">3.4 EMBEDDED PROGRAM WORKFLOW</strong>
+The firmware repeats the same four steps for every frame:
+
+   •    1. Capture – The camera grabs a low-resolution grayscale frame.
+   •    2. Analyse – The code looks for bright spots in the road region of the frame, ignoring
+        the sky area.
+   •    3. Decide – The code checks whether the bright area is above a set threshold (about 220
+        out of 255) and large enough to be a cluster of pixels rather than a single stray pixel.
+   •    4. Switch – GPIO 13 drives the relay. If an oncoming vehicle is detected, the relay is
+        released (high beam OFF, low beam ON). If the road is clear, the relay is energised
+        (high beam ON, low beam ON).
+
+Anti-flicker rule: the high beam is restored only after the road has stayed clear for about 1.5 to
+2 seconds. The threshold and the delay are starting values that are tuned during testing.
+
+
+
+
+                                                6</pre></section><section class="report-page" id="page-14"><div class="page-label">REPORT PAGE 14</div><pre>Figure 3.1: Working flow of the system
+
+<strong class="report-heading">3.5 CIRCUIT IMPLEMENTATION</strong>
+The ESP32-CAM is powered through its 5V pin. The relay module takes its coil power (VCC)
+from the same 5 V rail, and its COM terminal is also tied to +5 V. GPIO 13 of the ESP32-CAM
+drives the relay IN pin. The NO contact of the relay feeds the high-beam LED through a 5.6 Ω
+resistor, while the low-beam LED is connected to +5 V through its own 5.6 Ω resistor. All
+grounds are joined to a common ground rail. The NC contact is left unused.
+
+
+
+
+                Figure 3.2: Circuit diagram of the Automatic Headlight Dimmer
+
+
+
+
+                                              7</pre></section><section class="report-page" id="page-15"><div class="page-label">REPORT PAGE 15</div><pre><strong class="report-heading">3.6 POWER AND SAFETY DESIGN</strong>
+The figures below are design estimates that assume about 3.2 V forward voltage for a white 1 W
+LED. The actual current should be measured on the built prototype.
+                          Table 3.3: Power and safety design estimates
+ Quantity                  Value              Basis
+ Current per LED           ≈ 0.32 A           (5 V − 3.2 V) ÷ 5.6 Ω
+ Heat per resistor         ≈ 0.58 W           0.32² × 5.6 Ω, well within the 2 W rating
+ Estimated total draw      ≈ 1.1 A            Two LEDs, ESP32-CAM and relay; a 2 A supply
+                                              gives headroom
+
+The following precautions are followed:
+
+   •    Feed 5 V only to the 5V pin; the 3V3 pin cannot take 5 V.
+   •    Mount each 1 W star LED on a heatsink.
+   •    Check that the relay triggers reliably from a 3.3 V signal, and whether it is active-high or
+        active-low.
+   •    GPIO 13 is shared with the SD-card slot, so the SD card is left unused.
+
+
+
+
+                                                 8</pre></section><section class="report-page" id="page-16"><div class="page-label">REPORT PAGE 16</div><pre><strong class="report-heading">CHAPTER 4 – RESULTS AND DISCUSSION</strong>
+
+The prototype was assembled with the ESP32-CAM, the relay module and two 1 W LEDs
+mounted on heatsinks, and it was programmed through the Arduino IDE. This chapter describes
+how the prototype was tested, shows the prototype, explains the observed behaviour and lists
+the results, applications and limitations.
+
+<strong class="report-heading">4.1 TESTING METHODOLOGY</strong>
+The prototype is tested with a toy car placed in front of the camera, since real headlights are not
+used on the bench. Before powering the board, the wiring was checked against the connection
+table and the 5 V supply was connected to the 5V pin only. The behaviour was then observed in
+three states: a clear scene, a scene in which the oncoming light or vehicle appears in the road
+region, and the scene becoming clear again.
+
+During each state, the change of GPIO 13, the action of the relay and the state of the two LEDs
+were observed. The brightness threshold and the hold delay are starting values that are tuned
+during testing.
+
+<strong class="report-heading">4.2 PROTOTYPE IMAGES</strong>
+The working prototype built and tested by the team is shown in Figures 4.1 and 4.2.
+
+
+
+
+   Figure 4.1: Prototype under test with both
+      LEDs lit (ESP32-CAM and relay)
+
+
+
+
+                                                     Figure 4.2: Wiring layout of the prototype
+                                                         (ESP32-CAM, relay, 1 W LEDs)
+
+
+
+
+                                                9</pre></section><section class="report-page" id="page-17"><div class="page-label">REPORT PAGE 17</div><pre><strong class="report-heading">4.3 OBSERVED OUTPUT AND INTERPRETATION</strong>
+When the oncoming light or vehicle appears in the road region, GPIO 13 changes state, the
+relay releases and the high-beam LED turns off while the low-beam LED stays on. When the
+scene has been clear for the hold time, the relay energises again and the high beam returns.
+                              Table 4.1: Test cases and observed behaviour
+ Scene                           Expected behaviour                 Observed behaviour
+ Road clear                      Relay energised; high beam ON,     Both LEDs lit
+                                 low beam ON
+ Oncoming light or toy car       Relay released; high beam OFF,     High-beam LED off, low-beam
+ appears in the road region      low beam ON                        LED stays on
+ Scene clear for the hold        Relay energised again; high beam   High beam returns after the hold
+ time (about 1.5 to 2 s)         restored                           time
+ Power failure                   Relay unpowered; high beam         Follows from the normally-open
+                                 OFF (NO wiring)                    wiring
+
+The threshold of about 220 out of 255 and the hold time of about 1.5 to 2 seconds are starting
+values. No numerical detection accuracy is claimed in this report, because no calibrated test
+dataset was recorded.
+
+<strong class="report-heading">4.4 RESULTS AND APPLICATIONS</strong>
+Results
+   •     The system dips the high beam automatically, with no switch operated by the driver.
+   •     The low beam remains on in every state, so the road is never left dark.
+   •     The hold timer prevents rapid on-off flicker of the high beam.
+   •     The design estimates show about 0.32 A per LED and 0.58 W per resistor, within the 2
+         W rating, and a total draw of about 1.1 A from a 2 A supply.
+   •     With normally-open wiring, a power failure leaves the high beam off, which is the safe
+         state.
+
+Applications
+   •     Two-wheelers and cars as a low-cost add-on dimmer for existing headlights.
+   •     Night driving on highways and rural roads where oncoming glare is common.
+   •     Driver-assistance systems and smart-vehicle prototypes.
+   •     Teaching and research on vision-based embedded systems.
+
+<strong class="report-heading">4.5 LIMITATIONS AND RISK CONTROL</strong>
+The prototype has several limitations that should be understood before any further use:
+
+   •     It was tested on the bench with a toy car, not with real headlights or on a road.
+
+
+
+                                                   10</pre></section><section class="media-section" id="prototype-gallery"><div class="eyebrow">BUILD GALLERY</div><h2>Our Prototype – Circuit Photos</h2><p class="muted">The submitted prototype photographs are placed here within the report flow.</p><div class="gallery"><figure><img src="assets/images/circuit-1.webp" alt="Automatic headlight dimmer prototype circuit photo 1"><figcaption>Prototype wiring – photo 1</figcaption></figure><figure><img src="assets/images/circuit-2.webp" alt="Automatic headlight dimmer prototype circuit photo 2"><figcaption>Prototype wiring – photo 2</figcaption></figure><figure><img src="assets/images/circuit-3.webp" alt="Automatic headlight dimmer prototype circuit photo 3"><figcaption>Prototype wiring – photo 3</figcaption></figure></div><div class="video-card"><div><div class="eyebrow">PROJECT DEMONSTRATION</div><h2>Project Video Clip</h2><p class="muted">Play the uploaded demonstration video here.</p></div><video controls preload="metadata" playsinline><source src="assets/videos/project-demo.mp4" type="video/mp4">Your browser does not support HTML video.</video></div></section><section class="report-page" id="page-18"><div class="page-label">REPORT PAGE 18</div><pre>•   A simple brightness threshold may treat other bright objects, such as street lamps or
+       signs, as oncoming headlights. Better detection is listed as future work.
+   •   The threshold and the hold delay are starting values and need tuning for different
+       lighting conditions.
+   •   The current and heat figures are design estimates and must be measured on the built
+       prototype.
+   •   The prototype is not a certified vehicle lighting product and should not be fitted to a real
+       vehicle without further testing.
+
+For safe operation, 5 V must be fed only to the 5V pin of the ESP32-CAM, each 1 W LED must
+be mounted on a heatsink, and power must be disconnected before wiring is changed.
+
+
+
+
+                                               11</pre></section><section class="report-page" id="page-19"><div class="page-label">REPORT PAGE 19</div><pre><strong class="report-heading">CHAPTER 5 – CONCLUSION AND FUTURE ENHANCEMENTS</strong>
+
+Safer nights with a simple, low-cost design. One camera module and one relay are enough to
+automate beam dipping, while the always-on low beam keeps the road lit in every state. The
+Spark-X prototype shows that a vision-based high-beam controller can be built from easily
+available parts, and it can be extended with smarter sensing, smooth PWM dimming and
+adaptive matrix lighting.
+
+The current prototype should be understood as a proof of concept. It was tested on the bench
+with a toy car, its threshold and hold time are starting values, and its electrical figures are design
+estimates. Further testing and tuning are required before any practical use. If a machine can
+spare someone even one blind moment, we believe it is worth building.
+
+<strong class="report-heading">5.1 FUTURE ENHANCEMENTS</strong>
+    •    AI vehicle detection: A small on-device model to tell headlights apart from street
+         lamps and signs.
+    •    Adaptive matrix beam: Dim only the LED segments pointing at another vehicle.
+    •    Solid-state switching: Replace the relay with a MOSFET for silent, smooth PWM
+         dimming.
+    •    Vehicle-to-vehicle link: Cars announce their approach and dip beams before glare
+         occurs.
+    •    Curve-aware lighting: Steer the beam using steering angle and GPS road data.
+    •    Connected dashboard: Tune sensitivity from a phone and update firmware wirelessly.
+
+Planned roadmap: Now – prototype with a camera, one relay and two LEDs; Next – ambient
+light check and better filtering; Later – MOSFET and PWM control; Vision – AI, matrix LEDs
+and V2V communication.
+
+
+
+
+                                                 12</pre></section><section class="report-page" id="page-20"><div class="page-label">REPORT PAGE 20</div><pre><strong class="report-heading">APPENDIX I – OPERATING PROCEDURE AND PRECAUTIONS</strong>
+
+To run the prototype demonstration, follow these steps:
+
+   •   Connect the components as shown in Figure 3.2 and Table 3.2, with all grounds joined
+       to a common ground rail.
+   •   Feed 5 V only to the 5V pin of the ESP32-CAM and to the relay VCC and COM
+       terminals.
+   •   Confirm that both 1 W LEDs are mounted on heatsinks and that each has its 5.6 Ω series
+       resistor.
+   •   Power the prototype from the 5 V, 2 A supply. The low-beam LED should light, and the
+       high-beam LED should light when the road is clear.
+   •   Place a toy car in front of the camera and observe that the relay releases, the high-beam
+       LED turns off and the low-beam LED stays on.
+   •   Remove the toy car and observe that the high beam returns after the hold time of about
+       1.5 to 2 seconds.
+
+Precautions:
+   •   Do not handle wiring while the board is powered.
+   •   Never give power to the 3V3 pin.
+   •   Leave the SD card unused, because GPIO 13 is shared with the SD-card slot.
+   •   Do not present the bench prototype as a certified vehicle lighting product.
+
+
+
+
+                                              13</pre></section><section class="report-page" id="page-21"><div class="page-label">REPORT PAGE 21</div><pre><strong class="report-heading">REFERENCES</strong>
+
+1.   Espressif Systems, “ESP32 Series Datasheet”, espressif.com.
+
+2.   Ai-Thinker, “ESP32-CAM Development Board Product Specification”.
+
+3.   Espressif Systems, “ESP32 Camera Driver (esp32-camera) and Arduino core for the
+     ESP32”, github.com/espressif.
+
+4.   OmniVision, “OV2640 Color CMOS UXGA CameraChip Datasheet”.
+
+
+
+
+                                            14</pre></section><section class="report-page"><h2>Original report file</h2><p>The complete source PDF is also included as a separate file for reference.</p><a class="download" href="assets/original-report.pdf" download>Download original PDF</a></section></main></div><footer>Automatic Headlight Dimmer · Team Spark-X · Project presentation website</footer></body></html>
